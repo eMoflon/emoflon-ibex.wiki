@@ -1,2 +1,2 @@
-Welcome to the eMoflon::IBeX wiki!
+Welcome to the eMoflon::IBeX FAQ!
 
