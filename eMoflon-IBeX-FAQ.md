@@ -1,4 +1,4 @@
-Welcome to the eMoflon::IBeX FAQ!
+## Welcome to the eMoflon::IBeX FAQ!
 
 - **Problem**: The eMoflon perspective can't be opened.
   - Possible solution: Install and use Java JDK >=17 to run Eclipse/eMoflon.
