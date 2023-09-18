@@ -13,6 +13,6 @@ As well as the following noticable helper tools:
 * Match Analyser
 * Model Change Protocol
 
-Together with the *sequential synchronization Framework* and *local consistency check framework*, all these tools are utilized by INTEGRATE to form a synchronization tool kit. Fragments are used to compose a custom synchronization flow. INTEGRATE provides a set of predefined Fragments:
+Together with the *sequential synchronization framework* and *local consistency check framework*, all these tools are utilized by INTEGRATE to form a synchronization tool kit. Fragments are used to compose a custom synchronization flow. INTEGRATE provides a set of predefined Fragments:
 
 * Fragment Provider
