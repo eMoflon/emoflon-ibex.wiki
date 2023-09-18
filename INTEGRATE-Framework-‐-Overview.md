@@ -1,5 +1,3 @@
-## INTEGRATE Framework - Overview
-
 INTEGRATE is a collection of tools that provide functionalities needed for various advanced eMoflon::IBeX features like concurrent synchronization, and higher-order repair. It comprises the following tools:
 
 * Precedence Graph
